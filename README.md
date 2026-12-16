@@ -7,12 +7,12 @@ Landing page statis untuk KINAYA, dibuat menggunakan HTML, CSS, dan JavaScript v
 Buka `index.html` di browser. Tidak ada proses instalasi atau build.
 
 ## Sebelum dipublikasikan
+1. Nomor WhatsApp bisnis sudah diatur ke `62812205341990` pada `js/config.js`.
+2. Pastikan nomor tetap terverifikasi sebelum publikasi.
+3. Lengkapi harga, paket, ketentuan, durasi, dan kebijakan lain yang masih belum ditetapkan jika diperlukan.
+4. Periksa kembali tampilan dan tautan pada perangkat ponsel dan desktop.
 
-1. Buka `js/config.js` dan isi `whatsappNumber` dengan nomor bisnis terverifikasi dalam format internasional, hanya angka (contoh format: `6281234567890`).
-2. Lengkapi harga, paket, ketentuan, durasi, dan informasi lain yang saat ini ditandai sebagai placeholder setelah detail bisnis ditetapkan.
-3. Periksa kembali tampilan dan tautan pada perangkat ponsel dan desktop.
-
-Jika nomor WhatsApp belum diisi, tombol konsultasi akan menuju informasi kontak di halaman dan tidak membuat tautan ke nomor palsu. Setelah nomor tersedia, tombol akan membuka WhatsApp dengan pesan sesuai layanan yang dipilih.
+Tombol konsultasi akan membuka WhatsApp dengan pesan otomatis sesuai layanan atau konteks yang dipilih.
 
 ## Struktur
 
@@ -21,3 +21,4 @@ Jika nomor WhatsApp belum diisi, tombol konsultasi akan menuju informasi kontak 
 - `js/config.js` — konfigurasi kontak bisnis.
 - `js/main.js` — navigasi mobile, tahun footer, dan tautan WhatsApp.
 - `PROJECT_BRIEF.md` — sumber kebutuhan proyek.
+- `assets/image/` — logo, favicon, ikon, preview portfolio, dan screenshot review.
