@@ -47,7 +47,7 @@
     {
       title: "Katalog Menu Cafe Haju",
       category: "Katalog Produk / Menu Digital",
-      description: "Katalog menu digital yang membantu pelanggan melihat pilihan makanan dan minuman secara praktis melalui smartphone.",
+      description: "Katalog menu digital yang membantu pelanggan melihat pilihan makanan dan minuman sampai melakukan order secara praktis melalui smartphone.",
       url: "https://katalog-menu-cafe-haju.pages.dev/",
       desktopImage: "assets/image/sample-katalog-menu-desktop.png",
       mobileImage: "assets/image/sample-katalog-menu-mobile.png"
