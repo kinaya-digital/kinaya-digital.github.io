@@ -195,24 +195,48 @@ h1, h2, h3 { font-family: var(--display); }
 .invite-flower { position: absolute; bottom: 22px; color: #c7a574; font-size: 19px; }
 .example-card:nth-child(2) .example-label { margin-top: 14px; }
 .portfolio { background: var(--paper); }
-.portfolio-card { display: grid; grid-template-columns: 1.08fr .92fr; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: white; }
-.portfolio-preview { position: relative; min-height: 420px; overflow: hidden; background: #eef0e8; }
-.portfolio-preview img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 34%; }
-.portfolio-badge { position: absolute; top: 18px; left: 18px; padding: 7px 10px; border-radius: 999px; background: var(--green); color: white; font-size: 9px; font-weight: 700; letter-spacing: .06em; }
-.portfolio-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 55px); }
-.portfolio-index { margin-bottom: 10px; color: #879287; font-size: 9px; font-weight: 700; letter-spacing: .1em; }
-.portfolio-copy h3 { margin: 0 0 13px; font-size: clamp(22px, 2.5vw, 31px); letter-spacing: -.045em; line-height: 1.25; }
+.portfolio-list { display: grid; gap: 28px; }
+.portfolio-card { display: grid; grid-template-columns: .82fr 1.18fr; min-height: 420px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: white; box-shadow: 0 16px 40px rgb(43 58 47 / 7%); }
+.portfolio-card:nth-child(even) { grid-template-columns: 1.18fr .82fr; }
+.portfolio-card:nth-child(even) .portfolio-copy { order: 2; }
+.portfolio-card:nth-child(even) .portfolio-preview { order: 1; }
+.portfolio-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(28px, 4vw, 48px); }
+.portfolio-index { margin-bottom: 12px; color: #879287; font-size: 9px; font-weight: 700; letter-spacing: .1em; }
+.portfolio-badge { margin-bottom: 13px; padding: 7px 10px; border: 1px solid #dce5da; border-radius: 999px; background: #f1f5ed; color: var(--green); font-size: 9px; font-weight: 700; letter-spacing: .06em; }
+.portfolio-copy h3 { margin: 0 0 13px; font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -.045em; line-height: 1.25; }
 .portfolio-copy p { margin: 0 0 24px; color: var(--muted); font-size: 13px; line-height: 1.85; }
 .portfolio-actions { display: flex; flex-wrap: wrap; gap: 9px; }
 .portfolio-actions .button { min-height: 46px; font-size: 12px; }
+.portfolio-preview { position: relative; display: flex; min-width: 0; align-items: center; justify-content: center; padding: 54px 28px 38px; overflow: hidden; background: linear-gradient(145deg, #edf1e8 0%, #e3eadf 100%); }
+.browser-mockup { width: min(82%, 560px); overflow: hidden; border: 1px solid #d5dccd; border-radius: 10px; background: white; box-shadow: 0 18px 38px rgb(43 58 47 / 16%); }
+.browser-toolbar { display: flex; height: 27px; align-items: center; gap: 5px; padding: 0 9px; border-bottom: 1px solid #e8ebe3; background: #fbfcf8; }
+.browser-toolbar span { width: 7px; height: 7px; border-radius: 50%; background: #d4dacf; }
+.browser-toolbar span:first-child { background: #dfaa62; }
+.browser-toolbar span:nth-child(2) { background: #e5ce7f; }
+.browser-toolbar span:nth-child(3) { background: #91b29a; }
+.browser-toolbar i { width: 48%; height: 8px; margin-left: 7px; border-radius: 999px; background: #edf0ea; }
+.desktop-viewport { display: grid; height: 238px; place-items: center; overflow: hidden; background: #f6f7f2; }
+.desktop-viewport img { width: 100%; height: 100%; object-fit: contain; }
+.phone-mockup { position: absolute; right: 18px; bottom: 18px; width: 118px; padding: 7px 6px 8px; border: 5px solid #252b28; border-radius: 21px; background: #252b28; box-shadow: 0 15px 30px rgb(37 43 40 / 20%); }
+.phone-speaker { position: absolute; z-index: 2; top: 10px; left: 50%; width: 34px; height: 5px; transform: translateX(-50%); border-radius: 999px; background: #252b28; }
+.phone-viewport { aspect-ratio: 440 / 951; overflow: hidden; border-radius: 12px; background: white; }
+.phone-viewport img { width: 100%; height: 100%; object-fit: contain; }
 .reviews { background: #edf1e8; }
 .reviews-layout { display: grid; grid-template-columns: .38fr .62fr; align-items: center; gap: 55px; }
 .reviews-heading h2 { margin: 0 0 12px; font-size: clamp(32px, 4vw, 44px); letter-spacing: -.055em; line-height: 1.15; }
 .reviews-heading h2 span { color: var(--green); }
 .reviews-heading p:not(.eyebrow) { max-width: 360px; margin: 0; color: var(--muted); font-size: 13px; }
 .review-card { margin: 0; overflow: hidden; border: 1px solid #dde4d8; border-radius: 11px; background: white; box-shadow: 0 14px 35px rgb(43 58 47 / 8%); }
+.review-person { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 16px; border-bottom: 1px solid #edf0e9; }
+.review-person > div { display: flex; flex-direction: column; }
+.review-person strong { color: var(--ink); font-size: 13px; }
+.review-person span { color: var(--muted); font-size: 10px; }
+.review-person .review-product { align-items: flex-end; }
+.review-person .review-product strong { color: var(--green); }
+.review-image-link { display: block; background: #f4f5f0; }
 .review-card img { display: block; width: 100%; max-height: 520px; object-fit: contain; background: #f4f5f0; }
-.review-card figcaption { padding: 13px 16px; border-top: 1px solid #edf0e9; color: var(--muted); font-size: 11px; text-align: center; }
+.review-card .review-caption { padding: 13px 16px; border-top: 1px solid #edf0e9; color: var(--muted); font-size: 11px; text-align: center; }
+.review-caption a { display: inline-block; margin-left: 4px; color: var(--green); font-weight: 700; text-decoration: none; }
 .process-list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin: 50px 0 0; padding: 0; list-style: none; }
 .process-list li { position: relative; padding: 0 18px 0 0; }
 .process-list li:not(:last-child)::after { position: absolute; top: 24px; right: 17px; left: 55px; border-top: 1px dashed #cfd8cc; content: ""; }
@@ -295,6 +319,11 @@ h1, h2, h3 { font-family: var(--display); }
   .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service-card { min-height: 310px; }
   .examples-layout { gap: 35px; }
+  .portfolio-card,
+  .portfolio-card:nth-child(even) { grid-template-columns: 1fr 1fr; }
+  .portfolio-preview { padding-inline: 18px; }
+  .phone-mockup { right: 8px; width: 108px; }
+  .desktop-viewport { height: 210px; }
   .faq-layout { gap: 45px; }
   .footer-main { gap: 45px; }
 }
@@ -352,9 +381,14 @@ h1, h2, h3 { font-family: var(--display); }
   .examples-layout { grid-template-columns: 1fr; gap: 34px; }
   .examples-intro { max-width: 560px; }
   .example-cards { max-width: 540px; margin-inline: auto; }
-  .portfolio-card { grid-template-columns: 1fr; }
-  .portfolio-preview { min-height: 280px; }
-  .portfolio-preview img { max-height: 360px; object-position: center 30%; }
+  .portfolio-card,
+  .portfolio-card:nth-child(even) { grid-template-columns: 1fr; }
+  .portfolio-card:nth-child(even) .portfolio-copy,
+  .portfolio-card:nth-child(even) .portfolio-preview { order: initial; }
+  .portfolio-preview { min-height: 310px; padding: 48px 12px 34px; }
+  .browser-mockup { width: calc(100% - 24px); }
+  .desktop-viewport { height: 220px; }
+  .phone-mockup { right: 10px; bottom: 12px; width: 102px; }
   .portfolio-copy { padding: 24px 20px 26px; }
   .portfolio-actions { flex-direction: column; align-items: stretch; }
   .reviews-layout { grid-template-columns: 1fr; gap: 24px; }
@@ -394,6 +428,11 @@ h1, h2, h3 { font-family: var(--display); }
   .hero-art { min-height: 330px; }
   .shop-illustration { bottom: 32px; left: 0; transform: scale(.78); }
   .phone-card { top: 57px; right: 1%; transform: scale(.74) rotate(5deg); }
+  .portfolio-preview { min-height: 280px; }
+  .desktop-viewport { height: 190px; }
+  .phone-mockup { width: 92px; }
+  .portfolio-actions .button { width: 100%; }
+  .review-person { align-items: flex-start; }
   .tag-link { left: -3px; }
   .tag-qr { right: -2px; }
   .service-card { min-height: 330px; padding-inline: 12px; }
